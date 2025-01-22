@@ -1,8 +1,10 @@
-# Twelves RPG
+Tu línea sanguínea determina tus rasgos y características físicas.
 
-Welcome to the Twelves RPG wiki!
+# Humano
+La raza mas abundante de todas. Habitan en casi todas partes y se adaptan a la cultura de cada lugar en el que están.
 
-## Index
+# Altari (Elfos)
+Antaño eran el pueblo mas grande del mundo. Ahora viven en el Archipiélago de Mereldar.
 
-1. The Game
-2. Character creation
+# Orsari (Orcos)
+<descripción pendiente>
