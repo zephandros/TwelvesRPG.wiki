@@ -5,7 +5,7 @@ Twelves en su forma mas básica es un juego de rol narrativo, donde se pretende 
 Para jugar a Twelves se necesita:
 * Un Narrador  
 * Al menos un jugador  
-* Dos dados de doce caras y unos cuantos dados de 6 caras  
+* Dos dados de doce caras y unos cuantos dados de seis caras  
 * Papel y algo con qué escribir
 
 ## El Narrador
@@ -30,6 +30,15 @@ El puntaje base siempre es doce.
 
 #### Dificultad  
 La Dificultad la determina el Narrador.
+
+| Dificultad | Modificador |
+| ---------- | :---------: |
+| Muy Fácil  |     +4      |
+| Sencillo   |     +2      |
+| Promedio   |      0      |
+| Complicado |     -2      |
+| Difícil    |     -4      |
+
 #### Situación
 Las circunstancias en las que ocurre la acción modifican el puntaje.
 | Favorable  | Neutral | Desfavorable |
