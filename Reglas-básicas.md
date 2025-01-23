@@ -5,7 +5,7 @@ Twelves en su forma mas básica es un juego de rol narrativo, donde se pretende 
 Para jugar a Twelves se necesita:
 * Un Narrador  
 * Al menos un jugador  
-* Dos dados de doce caras y unos cuantos dados de seis caras  
+* Dos dados de 12 caras y unos cuantos dados de 6 caras  
 * Papel y algo con qué escribir
 
 ## El Narrador
@@ -23,10 +23,11 @@ A medida que la trama avanza se pueden presentar Eventos, que son situaciones en
 Todas las tiradas se hacen con dos dados de doce caras (2d12). El resultado debe ser menor o igual a la puntuación del evento.
 
 ### Puntuación
-Todos los eventos tienen una puntuación que se calcula de la siguiente manera:  
-> 12 + Dificultad + Situación + Estadistica + Pericia 
+Todos los eventos tienen una puntuación base de 12 y se le añaden modificadores adicionales. La fórmula es la siguiente:  
 
-El puntaje base siempre es doce. 
+```
+12 + Dificultad + Situación + Estadistica + Pericia 
+```
 
 #### Dificultad  
 La Dificultad la determina el Narrador.
