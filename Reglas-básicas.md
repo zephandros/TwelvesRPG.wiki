@@ -26,7 +26,7 @@ Todas las tiradas se hacen con dos dados de doce caras (2d12). El resultado debe
 Todos los eventos tienen una puntuación base de 12 y se le añaden modificadores adicionales. La fórmula es la siguiente:  
 
 ```
-12 + Dificultad + Situación + Estadistica + Pericia 
+12 + Dificultad + Situación + Estadística + Pericia 
 ```
 
 #### Dificultad  
@@ -42,6 +42,20 @@ La Dificultad la determina el Narrador.
 
 #### Situación
 Las circunstancias en las que ocurre la acción modifican el puntaje.
+
 | Favorable  | Neutral | Desfavorable |
 | :--------: | :-----: | :----------: |
 |     +3     |    0    |      -3      |
+
+Si tienes alguna experiencia que pueda servir para puntuación, la situación se vuelve favorable.
+
+Si tienes alguna característica que pueda servir o perjudicar la situación, esta se vuelve favorable o desfavorable.
+
+El modificador se vuelve favorable si el número de Experiencias o Características positivas es mayor que las negativas.
+
+El modificador se vuelve desfavorable si el número de Experiencias o Características negativas es mayor que las positivas.
+
+#### Estadística
+
+
+#### Pericia
