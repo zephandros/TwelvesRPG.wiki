@@ -3,7 +3,7 @@ Bienvenido a la Wiki de Twelves
 
 ***
 
-Contents  
+Índice    
 1. [Atributos](https://github.com/zephandros/TwelvesRPG/wiki/Atributos)  
 1.1. Fuerza  
 1.2. [Destreza](https://github.com/zephandros/TwelvesRPG/wiki/Destreza)  
