@@ -1,9 +1,9 @@
 # TWELVES RPG
-Welcome to the TwelvesRPG wiki!
+Bienvenido a la Wiki de Twelves
 
 ***
 
 Contents  
-1. [Stats]()
+1. [Atributos](https://github.com/zephandros/TwelvesRPG/wiki/Atributos)
 
 ***
