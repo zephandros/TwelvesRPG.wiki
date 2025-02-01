@@ -1,17 +1,31 @@
 ## Atributos Base
 
-### Fuerza
-Determina el peso que una persona puede levantar.  
+> IDEA  
+> 4 STATS: FÍSICO, DESTREZA, INTELECTO, PRESENCIA
 
-Aporta al Ataque cuando es cuerpo a cuerpo.  
+> FÍSICO
+> * Resistencia
+> * Carga
+> * Meleé
+> * Instinto
 
-### Intelecto
-Determina el conocimiento del personaje. Entre mas alto, mejor se desempeña en acciones como Investigación, Conocimiento ó Idiomas.
+> DESTREZA
+> * Velocidad
+> * Reflejos
+> * Percepción
+> * Maña
 
+> INTELECTO  
+> * Razonamiento
+> * Investigación
+> * Idiomas
+> * Conocimiento
 
-### Voluntad
-### Sentidos
-### Carisma
+> PRESENCIA
+> * Intimidar
+> * Persuación
+> * Empatía
+> * Voluntad
 
 ## Atributos secundarios
 
